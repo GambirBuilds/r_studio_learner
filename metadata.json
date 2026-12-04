@@ -1,0 +1,6 @@
+{
+  "name": "R-STUDIO LEARNER",
+  "description": "Learn R. Master Data. Build Your Future. Complete interactive R programming and RStudio learning platform from zero to professional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
